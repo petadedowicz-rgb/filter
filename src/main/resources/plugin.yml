@@ -1,0 +1,8 @@
+name: ChatFilter
+version: '1.0'
+main: pl.chatfilter.ChatFilter
+api-version: '1.20'
+commands:
+  slowo: {permission: chatfilter.use, usage: "/slowo <dodaj|usun|lista> [slowo]"}
+permissions:
+  chatfilter.use: {default: op}
